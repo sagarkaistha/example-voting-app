@@ -1,5 +1,7 @@
 # Example Voting App
 
+just checking
+
 A simple distributed application running across multiple Docker containers.
 
 ## Getting started
